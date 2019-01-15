@@ -15,5 +15,6 @@ variable _listKey can manipulate the list items by insertItem or removeItem:
     _listKey.currentState.insertItem(index, duration: Duration(milliseconds: 500));
     _listKey.currentState.removeItem(index, _removeItemBuilder, duration: Duration(milliseconds: 500));
     // each of insert or remove item will trigger a series of animation events, which drives the item animation;
-Detailed coding please visit 
- 
+Detailed coding please visit:
+   
+    https://github.com/kevin-zhaotk/FlutterDemo/blob/master/lib/animation/CustomAnimatedList.dart
